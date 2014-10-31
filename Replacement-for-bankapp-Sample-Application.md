@@ -1,4 +1,4 @@
-While the existing Tuxedo bankapp sample application demonstrates a number of Tuxedo features including:
+While the existing Tuxedo [bankapp](http://docs.oracle.com/cd/E53645_01/tuxedo/docs12cr2/tutor/tutba.html) sample application demonstrates a number of Tuxedo features including:
 
 1. Global (XA) transactions
 2. Variety of buffer types (FML or FML32, VIEW or VIEW32)
