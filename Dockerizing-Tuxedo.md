@@ -4,4 +4,4 @@
 
 There is a start at dockerizing Tuxedo in the docker folder.  It is basically modeled after the work Bruno Borges did in [dockerizing WebLogic Server](https://github.com/weblogic-community/weblogic-docker).  One of the issues is that you can't really create a docker image that contains Oracle software that you plan to distribute.  So what Bruno did was to create a script that basically automates the creation of a docker image containing WLS.  That's basically where the stuff in the docker folder sits.
 
-It might be interesting to automate the creation of a docker image that contains the necessary components to 
+It might be interesting to automate the creation of a docker image that contains the necessary components to run any samples produced here.  So if someone wants to try Tuxedo and one or more features, that they just start a docker image and have everything ready to go.
