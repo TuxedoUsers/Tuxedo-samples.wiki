@@ -1,6 +1,9 @@
 # Welcome to the Tuxedo-samples wiki!
 
-## Getting Started
+## Getting Started with git and GitHub
+Until the project gets more involved, it's probably simplest just to stay on the master branch, although if you're comfortable with git, please feel free to create branches.  For a trivial introduction to git, see [git in a nutshell](https://github.com/Tuxedo-Samples/Tuxedo-samples/wiki/git-in-a-nutshell).
+
+## Getting Started with Tuxedo
 To help people get started, Gary Jones has created a baseline VirtualBox VM.  It can be downloaded at: http://littles.name/tuxedodemos/TuxedoSamplesVM/
 
 An updated version of the VM can be found at:  http://littles.name/tuxedodemos/Tuxedo%20Samples%20VM%20V2/
