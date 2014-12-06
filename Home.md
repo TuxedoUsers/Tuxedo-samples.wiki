@@ -3,6 +3,9 @@
 ## Getting Started
 To help people get started, Gary Jones has created a baseline VirtualBox VM.  It can be downloaded at: http://littles.name/tuxedodemos/TuxedoSamplesVM/
 
+An updated version of the VM can be found at:  http://littles.name/tuxedodemos/Tuxedo%20Samples%20VM%20V2/
+
+----
 Once you have the VM running, you can download Tuxedo from [here](http://www.oracle.com/technetwork/middleware/tuxedo/downloads/index.html?ssSourceSiteId=ocomen).  Select the Tuxedo 12cR2 for Linux x86-64.  As well download the latest Tuxedo rolling patch from [My Oracle Support](https://support.oracle.com/) and select the Patches & Updates tab.  From there use the patch search operation to find the latest Tuxedo 12.1.3 rolling patch kit.
 
 Once you have those downloaded into your VM (in /home/tuxtest/Downloads), download these two file from the installer folder of this project:
