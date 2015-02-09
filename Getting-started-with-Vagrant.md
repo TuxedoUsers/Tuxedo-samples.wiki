@@ -11,3 +11,40 @@ Once you things set up, use the "vagrant up" command to create a new VirtualBox 
 
 If you wish to verify that Tuxedo is properly installed, connect to the VM using "vagrant ssh", then copy the provided simpapp_runme.sh script to an empty directory and invoke it passing it the location of the Tuxedo home as in:
     sh simpapp_runme.sh ~/tuxHome/tuxedo12.1.3.0.0
+
+If all is successful you should see something like:
+
+    [vagrant@tuxtest foo]$ sh simpapp_runme.sh ~/tuxHome/tuxedo12.1.3.0.0/
+    simpcl.c: In function ‘main’:
+    simpcl.c:43:12: warning: incompatible implicit declaration of built-in function ‘strlen’ [enabled by default]
+       sendlen = strlen(argv[1]);
+                 ^
+     simpcl.c:60:9: warning: incompatible implicit declaration of built-in function ‘strcpy’ [enabled by default]
+      (void) strcpy(sendbuf, argv[1]);
+             ^
+    Booting all admin and server processes in /home/vagrant/foo/tuxconfig
+    INFO: Oracle Tuxedo, Version 12.1.3.0.0, 64-bit, Patch Level 011
+    
+    Booting admin processes ...
+    
+    exec BBL -A :
+    	process id=7811 ... Started.
+    
+    Booting server processes ...
+    
+    exec simpserv -A :
+    	process id=7813 ... Started.
+    2 processes started.
+    Returned string is: IF YOU SEE THIS MESSAGE, SIMPAPP RAN OK
+    Shutting down all admin and server processes in /home/vagrant/foo/tuxconfig
+    
+    Shutting down server processes ...
+    
+    	Server Id = 1 Group Id = APPGRP Machine = site1:	shutdown succeeded
+    
+    Shutting down admin processes ...
+    
+    	Server Id = 0 Group Id = site1 Machine = site1:	shutdown succeeded
+    2 processes stopped.
+    [vagrant@tuxtest foo]$ 
+
