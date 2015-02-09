@@ -11,32 +11,32 @@ This will create a container running the image you just created and leave you in
 
 That will copy over the simpapp sample source files, build simpapp, create and load the configuration files, boot simpapp, and run the simpapp client.  The output should look like:
 
->sh simpapp_runme.sh ~/tuxHome/tuxedo12.1.3.0.0/ 
->simpcl.c: In function 'main': 
->simpcl.c:43: warning: incompatible implicit declaration of built-in function 'strlen' 
->simpcl.c:60: warning: incompatible implicit declaration of built-in function 'strcpy' 
->Booting all admin and server processes in /home/tuxtest/foo/tuxconfig 
->INFO: Oracle Tuxedo, Version 12.1.3.0.0, 64-bit, Patch Level 011 
-> 
->Booting admin processes ... 
-> 
->exec BBL -A : 
->	process id=45 ... Started. 
-> 
->Booting server processes ... 
-> 
->exec simpserv -A : 
->	process id=48 ... Started. 
->2 processes started. 
->Returned string is: IF YOU SEE THIS MESSAGE, SIMPAPP RAN OK 
->Shutting down all admin and server processes in /home/tuxtest/foo/tuxconfig 
-> 
->Shutting down server processes ... 
-> 
->	Server Id = 1 Group Id = APPGRP Machine = site1:	shutdown succeeded 
-> 
->Shutting down admin processes ... 
-> 
->	Server Id = 0 Group Id = site1 Machine = site1:	shutdown succeeded 
->2 processes stopped. 
-> 
+    sh simpapp_runme.sh ~/tuxHome/tuxedo12.1.3.0.0/ 
+    simpcl.c: In function 'main': 
+    simpcl.c:43: warning: incompatible implicit declaration of built-in function 'strlen' 
+    simpcl.c:60: warning: incompatible implicit declaration of built-in function 'strcpy' 
+    Booting all admin and server processes in /home/tuxtest/foo/tuxconfig 
+    INFO: Oracle Tuxedo, Version 12.1.3.0.0, 64-bit, Patch Level 011 
+    
+    Booting admin processes ... 
+     
+    exec BBL -A : 
+    	process id=45 ... Started. 
+     
+    Booting server processes ... 
+     
+    exec simpserv -A : 
+    	process id=48 ... Started. 
+    2 processes started. 
+    Returned string is: IF YOU SEE THIS MESSAGE, SIMPAPP RAN OK 
+    Shutting down all admin and server processes in /home/tuxtest/foo/tuxconfig 
+     
+    Shutting down server processes ... 
+     
+    	Server Id = 1 Group Id = APPGRP Machine = site1:	shutdown succeeded 
+     
+    Shutting down admin processes ... 
+     
+    	Server Id = 0 Group Id = site1 Machine = site1:	shutdown succeeded 
+    2 processes stopped. 
+    
