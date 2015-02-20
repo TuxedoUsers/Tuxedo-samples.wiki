@@ -3,7 +3,7 @@ To get started with Docker, you will need to download and install Docker.  Once 
 * tuxedo121300_64_Linux_01_x86.zip Tuxedo installer from the Tuxedo downloads page
 * p19927652_121300_Linux-x86-64.zip Tuxedo patch from My Oracle Support
 
-Unzip tuxedo_docker.zip and execute build.sh.  At the completion of that shell script you should have an Oracle Linux image that has Tuxedo installed and patched.  To run it use:
+Unzip tuxedo_docker.zip and execute build.sh as root.  If you don't want to run build.sh as root, then you need to add a group to your system called "docker" and add yourself to that group.  You will need to restart the docker service if you do this and either logout and login or perform "newgrp docker".  At the completion of that shell script you should have an Oracle Linux image that has Tuxedo installed and patched.  To run it use:
     sudo docker run -i -t oracle/tuxedo /bin/bash
 
 This will create a container running the image you just created and leave you in a shell.  From there you can verify Tuxedo is installed and working by copying the simpapp_runme.sh file to a temporary directory and executing it like:
