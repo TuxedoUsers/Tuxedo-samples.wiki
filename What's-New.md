@@ -1,0 +1,2 @@
+Aug 1,2015
+Leveraging the work of Alvaro Miranda and Mikael Sandström in their [racattack, meet ansible-oracle](https://oravirt.wordpress.com/2014/12/23/racattack-meet-ansible-oracle/) project, there is now a new subproject here that automates the set up of a RAC cluster and Tuxedo MP domain using the bankapp sample application.  After downloading the appropriate installers and patches, in two commands you can have a working RAC cluster and Tuxedo MP environment.  See the RAC folder for more details.
