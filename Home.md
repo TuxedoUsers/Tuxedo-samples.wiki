@@ -1,5 +1,8 @@
 # Welcome to the Tuxedo-samples wiki!
 
+## See What's New
+Check out the [What's New](https://github.com/TuxedoUsers/Tuxedo-samples/wiki/What's-New) page to see the latest happenings.
+
 ## Getting Started with git and GitHub
 Until the project gets more involved, it's probably simplest just to stay on the master branch, although if you're comfortable with git, please feel free to create branches.  For a trivial introduction to git, see [git in a nutshell](https://github.com/Tuxedo-Samples/Tuxedo-samples/wiki/git-in-a-nutshell).
 
